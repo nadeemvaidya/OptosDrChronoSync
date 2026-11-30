@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+build/
+dist/
+*.spec
+# never commit the app's data folder (sign-in, saved patient list, logs)
+secrets.bin
+patients.cache
+state.json
+config.json
+sync.log
+inspect.txt
+diagnose.txt
+*.zip
+*.pdf

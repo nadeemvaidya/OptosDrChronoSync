@@ -1,0 +1,5 @@
+requests>=2.31
+pystray>=0.19
+Pillow>=10.0
+pywinauto>=0.6.8; sys_platform == "win32"
+tzdata>=2024.1
