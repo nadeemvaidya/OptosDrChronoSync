@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.1 - 2026-12-05
+- Licensed under the GNU General Public License, version 3 (`LICENSE` added). No change to how the app works.
+
 ## 1.0.0 - 2026-11-29
 First version on GitHub.
 - Day's DrChrono schedule with "New patients only" / "All patients" views, plus an all-patients search tab backed by an encrypted local list.

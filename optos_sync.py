@@ -1,3 +1,12 @@
+# Optos / DrChrono Patient Sync
+# Copyright (C) 2026 Nadeem Vaidya
+#
+# This program is free software: you can redistribute it and/or modify it under the
+# terms of the GNU General Public License as published by the Free Software Foundation,
+# version 3. It is distributed WITHOUT ANY WARRANTY; without even the implied warranty
+# of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the LICENSE file or
+# <https://www.gnu.org/licenses/gpl-3.0.html> for details.
+# SPDX-License-Identifier: GPL-3.0-only
 """
 Optos <- drchrono manual patient sync  (Windows tray app)
 

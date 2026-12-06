@@ -89,3 +89,6 @@ Default: `C:\Program Files (x86)\Optos\Optomap Applications\Scheduler.exe`; the 
 
 ## Settings (`%APPDATA%\OptosDrChronoSync\config.json`)
 `scheduler_path`, `oauth_scope`, `redirect_port`, `max_send_attempts`, `confirm_mode`, `confirm_buttons`, `default_practitioner`, `default_iris` (Medium), `new_patient_match` ("new patient"), `schedule_view` (new/all), `run_automatically`, `auto_check_minutes` (5), `close_scheduler_after_send` (true), `seconds_after_close` (3), `save_wait_seconds` (90), `open_window_on_start`, `hide_cancelled`, `auto_refresh_minutes`, `patient_update_minutes` (15), `patient_full_refresh_hours` (24).
+
+## License
+Copyright (C) 2026 Nadeem Vaidya. Released under the GNU General Public License, version 3 (see `LICENSE`). The program comes with no warranty.
